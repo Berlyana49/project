@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style type="text/css">
+*{
+    text-decoration: none;
+}
+.navbar{
+    background: #BCC6E0; font-family: Calibri; padding-right: 15px;padding-left: 15px;
+}
+.navbar{
+    background: #BCC6E0; font-family: Calibri; padding-right: 15px;padding-left: 15px;
+}
+.navdiv{
+    display: flex; align-items: center; justify-content: space-betweeen;
+}
+.logo a{
+    font-size: 35px; font-weight: 600; color: white;
+}
+li{
+    list-style: none; display: inline-block;
+}
+li a{
+    color: white; font-size: 18px; font-weight: bold; margin-right: 25px;
+}
+button{
+    background-color: #2C497F; margin-left: 10px; border-radius: 10px; padding: 10px; width:
+     90px;
+}
+
+button a{
+    color: white; font-weight: bold; font-size: 15px;
+}
+button{
+    color: white; font-weight: bold; font-size: 15px;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: #fff;
+    transition:  0.3s ease;
+}
+.navbar ul li a :before{
+content:'';
+position: absolute;
+width:0;
+height:2px;
+left:0;
+bottom:-5px;
+background-color: #293961;
+transition:  0.3s ease;
+}
+.navbar ul li a:hover{
+    color:#293961;
+}
+.navbar-search{
+    display: flex;
+    align-items: center;
+    transition: 0.3s ease;
+}
+.navbar-search input{
+    padding:7px 15px;
+    border-radius: 25px;
+    border:none;
+    outline:none;
+    font-size: 17px;
+    margin-right: 10px;
+    width: 150px;
+    background-color: #fff;
+    color: #fff;
+    transition: 0.3s ease;
+}
+.navbar-search input:focus{
+width:200px;
+background-color: #2C497F;
+}
+.navbar-search button{
+    font-size: 17px;
+    padding:7px 15px;
+    background-color: #2C497F;
+    color:#fff;
+    border:none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.navbar-search button:hover{
+    background-color: #a3006b;
+}
+body{
+min-height: 100vh;
+background: #ECEFFE;
+}
+
+.logo {
+    font-family: Garamond;
+}
+
+.About {
+    text-align: center;
+    padding: 100px 0;
+    background: #BCC6E0;
+    color: #fff;
+}
+
+.About h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.About p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    background: #2C497F;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.containt {
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.wrapper{
+    margin: 0 auto;
+    padding: 30px 40px;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 700px;
+    background: #BCC6E0;
+    color: #fff;
+    border-radius: 30px;
+}
+
+.wrapper h1{
+    font-size: 38px;
+    text-align: center;
+}
+
+.wrapper h2{
+font-size: 25px;
+text-align: justify;
+}
+
+.wrapper .input-box{
+    position: relative;
+width: 400px;
+height: 50px;
+margin: 30px 0;
+}
+
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    font-size: 16px;
+    color: #fff;
+
+}
+
+.input-box input::placeholder{
+    color: #fff;
+}
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+.wrapper .forgot{
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: -15px 0 30px;
+}
+
+.forgot label input {
+    accent-color: #fff;
+    margin-right: 4px;
+}
+
+.forgot a {
+    font-weight: 600;
+    color:#fff;
+    text-decoration: none;
+}
+
+.forgot a:hover{
+    text-decoration: underline;
+    text-align: center;
+    color: #2C497F;
+}
+
+.wrapper .btn{
+    width: 100%;
+    height: 45px;
+    background: #2C497F;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0 , .1);
+    cursor: pointer;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 600;
+}
+
+.wrapper .register-link{
+    text-align: center;
+    margin: 20px 0 15px;
+}
+
+.register-link p a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link p a:hover{
+text-decoration: underline;
+color: #2C497F;
+}
+
+footer{
+    background-color: #BCC6E0;
+}
+
+.footerContainer{
+    width: 100%;
+    padding: 70px 30px 20px;
+}
+
+.socialIcons{
+    display: flex;
+    justify-content: center;
+}
+.socialIcons a{
+    text-decoration: none;
+    padding: 10px;
+    background-color: #2C497F;
+    margin: 10px;
+    border-radius: 50%;
+}
+
+.socialIcons a i{
+    font-size: 2em;
+    color: #fff;
+    opacity: 0.9;
+}
+
+.socialIcons a:hover{
+    background-color: #4967ad;
+    transition: 0.5s;
+
+}
+
+.socialIcons a:hover i{
+color: #fff;
+transition: 0.5s;
+}
+
+.footerNav{
+    margin: 30px 0;
+}
+
+.footerNav ul{
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+}
+
+.footerNav ul li a{
+    color: #fff;
+    margin: 20px;
+    text-decoration: none;
+    font-size: 1.3em;
+    opacity: 0.7;
+    transition: 0.5s;
+}
+
+.footerNav ul li a:hover{
+    opacity: 1;
+}
+
+.footerBottom{
+    background-color: #aab6d5;
+    padding: 20px;
+    text-align: center;
+}
+
+.footerBottom{
+    color: #fff;
+}
+
+.designer{
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 400;
+    margin: 0px 5px;
+}
+
+@media (max-width: 700px){
+    .footerNav ul{
+        flex-direction: column;
+    }
+    .footerNav ul li{
+        width: 100%;
+        text-align: center;
+        margin: 10px;
+    }
+}
+.footerNav ul li a:hover{
+    color: #4967ad;
+    transition: 0.5s;
+    }
+</style>
+</head>
+<body>
+    <nav>
+    <nav class="navbar">
+       <div class="navdiv">
+<div class="logo"><a href="About.html">Berlyn</a> </div>
+<ul>
+    <li><a href="About.html">About Me</a></li>
+    <li><a href="Projects.html">My Projects</a></li>
+    <li><a href="Contact.html">Contact</li>
+    <button><a href="SignIn.html">Sign In</a></li>
+    <button><a href="SignUp.html">Sign Up</a></li>
+</ul>
+</nav>
+
+<div style="position: relative; bottom: 50px; left: 800px;"><div class="navbar-search">
+   <input type="text" placeholder="Search. . .">
+     <button>Search</button></div>
+</div>
+       </div> 
+    </nav>
+    <section>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css'
+     rel='stylesheet'>
+    <div class="wrapper">
+        <form action="">
+            <h1>Welcome back!</h1>
+            <h2>Sign In</h2>
+            <div class="input-box">
+                <input type="text" placeholder="Username"
+                required>
+                <i class='bx bxs-user'></i>
+            </div>
+             <div class="input-box">
+                <input type="password" placeholder="Password"
+                required>
+                <i class='bx bxs-lock-alt'></i>
+            </div>
+            <br>
+            <div class="forgot">
+                
+                <a href="btn">Forgot password?</a>
+            </div>
+            <br>
+            <button type="submit" class="btn">Sign In</button>
+
+            <div class="register-link">
+                <p>Already have an account? <a href="file:///C:/Users/adi/Documents/Berlyana%20Avriliyanti%20Coding/.vscode/LKBB%20One%20page%20design/Multiple%20Page%20Design/SignUp.html">Sign Up</a></p>
+
+            </div>
+        </form>
+    </div>
+</section>
+<br>
+<br>
+<footer>
+    <div class="footerContainer">
+    <div class="socialIcons">
+        
+        <a href="https://www.instagram.com/b3ll_.lya?igsh=MWIxdDVqandpNWtoMg==" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://x.com/Berlynn_636?t=E7R7g3UrZgrr-q7D0zVNTw&s=09" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+        <a href="https://youtu.be/ZHgyQGoeaB0?si=buCHi2cpYrMcr6l6" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+    <div class="footerNav">
+        <ul>
+            <li><a href="About.html">About me</a></li>
+            <li><a href="Projects.html">My Projects</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+            <li><a href="SignIn.html">Sign In</a></li>
+            <li><a href="SignUp.html">Sign Up</a></li>
+        </ul>
+    </div>
+   
+</div>
+ <div class="footerBottom">
+        <p>Copyright &copy;2025; Design by <span class="designer">Berlyn</span></p>
+    </div>
+</footer>
+</body>
+</html>

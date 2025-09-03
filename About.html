@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" integrity="sha512-+4zCK9k+qNFUR5X+cKL9EIR+ZOhtIloNl9GIKS57V1MyNsYpYcUrUeQc9vNfzsWfV28IaLL3i96P9sdNyeRssA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style type="text/css">
+*{
+    text-decoration: none;
+}
+.navbar{
+    background: #BCC6E0; font-family: Calibri; padding-right: 15px;padding-left: 15px;
+}
+.navbar{
+    background: #BCC6E0; font-family: Calibri; padding-right: 15px;padding-left: 15px;
+}
+.navdiv{
+    display: flex; align-items: center; justify-content: space-betweeen;
+}
+.logo a{
+    font-size: 35px; font-weight: 600; color: white;
+}
+li{
+    list-style: none; display: inline-block;
+}
+li a{
+    color: white; font-size: 18px; font-weight: bold; margin-right: 25px;
+}
+button{
+    background-color: #2C497F; margin-left: 10px; border-radius: 10px; padding: 10px; width:
+     90px;
+}
+
+button a{
+    color: white; font-weight: bold; font-size: 15px;
+}
+button{
+    color: white; font-weight: bold; font-size: 15px;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: #fff;
+    transition:  0.3s ease;
+}
+.navbar ul li a :before{
+content:'';
+position: absolute;
+width:0;
+height:2px;
+left:0;
+bottom:-5px;
+background-color: #293961;
+transition:  0.3s ease;
+}
+.navbar ul li a:hover{
+    color:#293961;
+}
+.navbar-search{
+    display: flex;
+    align-items: center;
+    transition: 0.3s ease;
+}
+.navbar-search input{
+    padding:7px 15px;
+    border-radius: 25px;
+    border:none;
+    outline:none;
+    font-size: 17px;
+    margin-right: 10px;
+    width: 150px;
+    background-color: #fff;
+    color: #fff;
+    transition: 0.3s ease;
+}
+.navbar-search input:focus{
+width:200px;
+background-color: #2C497F;
+}
+.navbar-search button{
+    font-size: 17px;
+    padding:7px 15px;
+    background-color: #2C497F;
+    color:#fff;
+    border:none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.navbar-search button:hover{
+    background-color: #a3006b;
+}
+body{
+min-height: 100vh;
+background: #ECEFFE;
+}
+
+.logo {
+    font-family: Garamond;
+}
+
+.cta-button {
+    background: #2C497F;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.about-wrapper{
+    height: 100vh;
+}
+.about-left{
+    background: #2C497F;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.about-left-content > div{
+    background: #BCC6E0;
+    padding: 4rem 4rem 2.5rem 5rem;
+    text-align: center;
+}
+
+.about-left-content{
+    box-shadow: 0px 0px 18px -1px rgba(0, 0, 0, 0, 39);
+    -webkit-box-shadow: 0px 0px 18px -1px rgba(0, 0, 0, 0, 39);
+    -moz-box-shadow: 0px 0px 18px -1px rgba(0, 0, 0, 0, 39);
+}
+.about-img img{
+    display: block;
+    width: 200px;
+}
+.about-img{
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 50%;
+    transition: all 0.5s ease-in-out;
+}
+.shadow{
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    position: relative;
+    cursor: pointer;
+}
+.shadow::after{
+    content: "";
+    position: absolute;
+    background: rgba(0, 0, 0, 0.4);
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -20px;
+    height: 7px;
+    width: 50px;
+    filter: blur(3px);
+    -webkit-filter: blur(3px);
+    opacity: 0;
+    transition: all 0.6s ease;
+}
+
+.shadow:hover .about-img{
+    transform: translateY(-10px);
+}
+.shadow:hover::after{
+    opacity: 1;
+}
+.about-left-content h2{
+    font-size: 2rem;
+    margin: 2.2rem 0 0.6rem 0;
+    line-height: 1.2;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #edffec;
+}
+.about-left-content h3{
+    text-transform: uppercase;
+    font-weight: 300;
+    letter-spacing: 5px;
+    margin-top: 1.2rem;
+}
+.icons{
+    background: #feffec;
+    display: flex;
+    justify-content: center;
+    padding: 0.8rem 0;
+}
+.icons li{
+    list-style-type: none;
+    background: #1261A0;
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    margin: 0 0.5rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+}
+.icons li:hover{
+    background: #2C497F;
+    color: #fff;
+}
+.about-right{
+    background: #feffec;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5rem;
+    text-align: center;
+}
+.about-right h1{
+    font-size: 6rem;
+    text-transform: uppercase;
+}
+.about-right h1 span{
+    color: #dd2d43;
+}
+.about-right h2{
+    font-weight: 600;
+}
+
+.about-btns{
+    display: flex;
+    margin: 2rem 0;
+}
+.btn{
+    border: none;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    border: 2px solid #000;
+    border-radius: 20px;
+    padding: 0.55rem 0;
+    width: 130px;
+    font-weight: 600;
+    background: transparent;
+    margin: 0 0.5rem;
+    cursor: pointer;
+}
+.btn.btn-pink{
+    background: #dd2d43;
+    color: #fff;
+    border-color: #dd2d43;
+    transition: all 0.5s ease-in-out;
+}
+.btn.btn-pink:hover{
+    background: transparent;
+    border-color: #dd2d43;
+    color: #000;
+}
+.btn.btn-white{
+    transition: all 0.5s ease-in-out;
+    color: #000;
+}
+.btn.btn-white:hover{
+    background: #dd2d43;
+    border-color: #dd2d43;
+    color: #fff;
+}
+.about-para p{
+    font-weight: 300;
+    padding: 0.5rem;
+    opacity: 0.8;
+}
+
+@media screen and (min-width: 992px){
+    .about-wrapper{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .about-left{
+        position: relative;
+    }
+    .about-left-content{
+        position: absolute;
+        right: -50px;
+    }
+}
+
+.containt {
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+
+footer {
+    background: #BCC6E0;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    padding-top: 20px;
+    min-height: 70px;
+    transform: translateY(10%);
+    font-size: 15px;
+    font-weight: 300;
+    text-align: center;
+    border-bottom: #BCC6E0 3px solid;
+}
+
+.containt .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+</style>
+</head>
+<body>
+    <nav>
+    <nav class="navbar">
+       <div class="navdiv">
+<div class="logo"><a href="About.html">Berlyn</a> </div>
+<ul>
+    <li><a href="About.html">About Me</a></li>
+    <li><a href="Projects.html">My Projects</a></li>
+    <li><a href="Contact.html">Contact</li>
+    <button><a href="SignIn.html">Sign In</a></li>
+    <button><a href="SignUp.html">Sign Up</a></li>
+</ul>
+</nav>
+
+<div style="position: relative; bottom: 50px; left: 800px;"><div class="navbar-search">
+   <input type="text" placeholder="Search. . .">
+     <button>Search</button></div>
+</div>
+       </div> 
+    </nav>
+</div>
+
+<div class="about-wrapper">
+    <div class="about-left">
+        <div class="about-left-content">
+            <div>
+                <div virtualkeyboardpolicy="shadow">
+                    <div class="about-img">
+                        <img src="wut.jpeg" alt="about image">
+                    </div>
+                </div>
+
+                <h2>Berlyana<br>Avriliyanti</h2>
+                <h3>Project Web</h3>
+            </div>
+
+            <ul class="icons">
+                <a href="https://x.com/Berlynn_636?t=E7R7g3UrZgrr-q7D0zVNTw&s=09" target="_blank"><li><i class = "fab fa-twitter"></i></li></a>
+                <a href="https://youtu.be/ZHgyQGoeaB0?si=buCHi2cpYrMcr6l6" target="_blank"><li><i class="fab fa-youtube"></i></li></a>
+                <a href="https://www.instagram.com/b3ll_.lya?igsh=MWIxdDVqandpNWtoMg==" target="_blank"><li><i class = "fab fa-instagram"></i></li></a>
+            </ul>
+        </div>
+    </div>
+
+    <div class="about-right">
+        <h1>Bonjour<span>!</span></h1>
+        <h2> Here what I do</h2>
+        <div class="about-btns">
+            <a href="Projects.html"><button type = "button" class="btn btn-white">Projects</button></a>
+        </div>
+
+    <div class="about-para">
+        <p>Hi, I'm Berlyana Avriliyanti, a student at SMKN 6 Tangerang Selatan, and my major is Software Engineering</p>
+        <p>Also i'm still learning various of programming languages like HTML, Python, and JavaScript.</p>
+    </div>
+    </div>
+</div>
+
+
+</body>
+</html>
